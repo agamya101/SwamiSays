@@ -1,4 +1,4 @@
-# SwamiSays 🪔
+# SwamiSays
 
 > Turn your personal dilemma into a 30–60 second vertical video — narrated with verified quotes from Swami Vivekananda's collected works.
 
@@ -161,7 +161,7 @@ Test files cover: intent classifier, quote integrity, API endpoints, and the vid
 | Backend (FastAPI + FFmpeg) | Railway or Render |
 | Database | Migrate SQLite → Supabase (Postgres) for production |
 
-> ⚠️ The video rendering pipeline (FFmpeg + ML model) is not suitable for Vercel serverless functions due to timeout limits and binary size. Host the backend on a persistent server.
+> The video rendering pipeline (FFmpeg + ML model) is not suitable for Vercel serverless functions due to timeout limits and binary size. Host the backend on a persistent server.
 
 ---
 
